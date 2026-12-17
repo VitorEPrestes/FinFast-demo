@@ -1,8 +1,12 @@
 # FinFast
 
-Aplicativo de finanças pessoais que fiz para uso próprio. Ele responde a duas perguntas: quanto eu gastei e quanto vai sobrar.
+Aplicativo de finanças pessoais que fiz para uso próprio. Ele responde a três perguntas: quanto eu gastei, quanto posso gastar e o que tenho para pagar.
 
 ![Painel com receitas, despesas e gastos por categoria](imagens/painel.png)
+
+## Sobre o estado do projeto
+
+O FinFast tem bugs, porque nunca foi o meu foco. Eu só queria ver quanto gastei, quanto posso gastar e o que tenho para pagar. No fundo, é uma planilha de Excel com engenharia demais, e eu nem usava a maioria das funções. Use como exemplo do que dá para montar, sem esperar um produto acabado.
 
 ## Telas
 
